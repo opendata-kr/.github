@@ -18,7 +18,7 @@ PR, 이슈, 문서, 리뷰로 참여하는 모든 사람. 별도 자격이 필�
 
 리뷰와 병합 권한을 가진 사람. 표준을 지키고 기여자를 돕는 책임을 집니다.
 
-- 현재 메인테이너: [@harryjhin](https://github.com/harryjhin) (프로젝트 메인테이너)
+- 현재 메인테이너: [@jujinhyeon](https://github.com/jujinhyeon) (프로젝트 메인테이너)
 
 ### 메인테이너가 되는 법
 
